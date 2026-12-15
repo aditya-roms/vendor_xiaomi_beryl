@@ -42645,35 +42645,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libwifi-hal-mtk",
-    owner: "xiaomi",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libwifi-hal-mtk.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "liblog",
-                "libnl",
-                "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libwpfa",
     owner: "xiaomi",
     strip: {
@@ -47207,48 +47178,48 @@ cc_prebuilt_library_shared {
                 "libcam.hal3a.log",
                 "libmtkcam_stdutils",
                 "libcameracustom.lens",
-                "s5khm6_ofilm_main_i_mipi_raw_global_IdxMgr",
-                "s5khm6_ofilm_main_i_mipi_raw_india_IdxMgr",
                 "s5khm6_ofilm_main_i_mipi_raw_IdxMgr",
+                "s5khm6_ofilm_main_i_mipi_raw_india_IdxMgr",
+                "s5khm6_ofilm_main_i_mipi_raw_global_IdxMgr",
+                "s5khm6_aac_main_ii_mipi_raw_IdxMgr",
                 "s5khm6_aac_main_ii_mipi_raw_india_IdxMgr",
                 "s5khm6_aac_main_ii_mipi_raw_global_IdxMgr",
-                "s5khm6_aac_main_ii_mipi_raw_IdxMgr",
                 "imx882_aac_main_i_mipi_raw_india_IdxMgr",
                 "imx882_aac_main_i_mipi_raw_global_IdxMgr",
                 "imx882_aac_main_i_mipi_raw_IdxMgr",
                 "imx882_ofilm_main_ii_mipi_raw_india_IdxMgr",
-                "imx882_ofilm_main_ii_mipi_raw_global_IdxMgr",
                 "imx882_ofilm_main_ii_mipi_raw_IdxMgr",
+                "imx882_ofilm_main_ii_mipi_raw_global_IdxMgr",
                 "gc16b3c_aac_front_i_mipi_raw_IdxMgr",
-                "gc16b3c_aac_front_i_mipi_raw_global_IdxMgr",
                 "gc16b3c_aac_front_i_mipi_raw_india_IdxMgr",
-                "sc1620_ofilm_front_ii_mipi_raw_india_IdxMgr",
+                "gc16b3c_aac_front_i_mipi_raw_global_IdxMgr",
                 "sc1620_ofilm_front_ii_mipi_raw_global_IdxMgr",
+                "sc1620_ofilm_front_ii_mipi_raw_india_IdxMgr",
                 "sc1620_ofilm_front_ii_mipi_raw_IdxMgr",
                 "ov20b40_aac_front_i_mipi_raw_IdxMgr",
                 "ov20b40_aac_front_i_mipi_raw_india_IdxMgr",
                 "ov20b40_aac_front_i_mipi_raw_global_IdxMgr",
-                "ov20b40_ofilm_front_ii_mipi_raw_IdxMgr",
                 "ov20b40_ofilm_front_ii_mipi_raw_india_IdxMgr",
+                "ov20b40_ofilm_front_ii_mipi_raw_IdxMgr",
                 "ov20b40_ofilm_front_ii_mipi_raw_global_IdxMgr",
-                "sc820cs_aac_ultra_i_mipi_raw_IdxMgr",
                 "sc820cs_aac_ultra_i_mipi_raw_india_IdxMgr",
                 "sc820cs_aac_ultra_i_mipi_raw_global_IdxMgr",
+                "sc820cs_aac_ultra_i_mipi_raw_IdxMgr",
                 "sc820cs_ofilm_ultra_ii_mipi_raw_india_IdxMgr",
                 "sc820cs_ofilm_ultra_ii_mipi_raw_IdxMgr",
                 "sc820cs_ofilm_ultra_ii_mipi_raw_global_IdxMgr",
+                "sc202cs_aac_depth_i_mipi_raw_india_IdxMgr",
                 "sc202cs_aac_depth_i_mipi_raw_IdxMgr",
                 "sc202cs_aac_depth_i_mipi_raw_global_IdxMgr",
-                "sc202cs_aac_depth_i_mipi_raw_india_IdxMgr",
-                "sc202cs_ofilm_depth_ii_mipi_raw_IdxMgr",
                 "sc202cs_ofilm_depth_ii_mipi_raw_india_IdxMgr",
+                "sc202cs_ofilm_depth_ii_mipi_raw_IdxMgr",
                 "sc202cs_ofilm_depth_ii_mipi_raw_global_IdxMgr",
                 "sc202pcs_aac_macro_i_mipi_raw_global_IdxMgr",
                 "sc202pcs_aac_macro_i_mipi_raw_IdxMgr",
                 "sc202pcs_aac_macro_i_mipi_raw_india_IdxMgr",
                 "sc202_ofilm_macro_ii_mipi_raw_global_IdxMgr",
-                "sc202_ofilm_macro_ii_mipi_raw_IdxMgr",
                 "sc202_ofilm_macro_ii_mipi_raw_india_IdxMgr",
+                "sc202_ofilm_macro_ii_mipi_raw_IdxMgr",
                 "libmtkcam_modulehelper",
                 "mtk000_mipi_raw_IdxMgr",
                 "libc++",
@@ -55954,6 +55925,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt",
+    owner: "xiaomi",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "vendor.xiaomi.sensor.citsensorservice-V1-ndk",
     owner: "xiaomi",
     strip: {
@@ -57690,7 +57686,7 @@ cc_prebuilt_binary {
                 "libbase",
                 "liblog",
                 "libbinder_ndk",
-                "vendor.xiaomi.hw.touchfeature-V1-ndk",
+                "vendor.xiaomi.hw.touchfeature-V1-ndk_prebuilt",
                 "android.frameworks.sensorservice-V1-ndk",
                 "android.hardware.sensors-V3-ndk",
                 "libhidlbase",
